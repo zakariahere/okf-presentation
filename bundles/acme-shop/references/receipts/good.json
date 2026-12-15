@@ -1,0 +1,1 @@
+{"query_id": "q-1001", "executed_sql": "SELECT SUM(total_eur) / 1.2 AS revenue_eur\nFROM orders\nWHERE EXTRACT(YEAR FROM placed_at) = $1", "result": 1234567.89}

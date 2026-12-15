@@ -1,0 +1,8 @@
+openapi: 3.1.0
+info: { title: Order service, version: "1.4.0" }
+paths:
+  /v1/orders:
+    post:
+      summary: Create an order
+      responses:
+        "201": { description: Created }

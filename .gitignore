@@ -1,0 +1,4 @@
+deck-src/node_modules/
+*.pdf
+~$*.pptx
+.idea/
